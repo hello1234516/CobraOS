@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CobraOS</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="desktop">
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+      <header class="top-bar">
+        <div class="top-left"><span class="cobra-symbol">C</span><strong>CobraOS</strong><span>File</span><span>View</span><span>Window</span></div>
+        <div class="top-right"><span>◔</span><span id="desktop-clock">--:--</span></div>
+      </header>
+      <section class="welcome-card" id="home-view">
+        <div class="mark">C</div>
+        <p class="eyebrow">COBRAOS 0.1</p>
+        <h1>Welcome to CobraOS</h1>
+        <p class="subtitle">Your workspace for CobraLM, Cobra Call, and Cobra Messaging.</p>
+        <button class="enter-button" id="enter-desktop">Enter CobraOS</button>
+        <button class="reset-button" id="reset-layout">Reset desktop layout</button>
+        <p class="hint">Press <kbd>Esc</kbd> to shut down CobraOS</p>
+      </section>
+      <div class="app-grid">
+        <button class="app-card" data-app="lm"><span>◈</span><strong>CobraLM</strong><small>AI workspace</small><i data-pin="lm">☆</i></button>
+        <button class="app-card" data-app="call"><span>⌁</span><strong>Cobra Call</strong><small>Voice and video</small><i data-pin="call">☆</i></button>
+        <button class="app-card" data-app="messaging"><span>✦</span><strong>Messaging</strong><small>Private conversations</small><i data-pin="messaging">☆</i></button>
+      </div>
+      <section class="app-view" id="app-view" hidden>
+        <button class="back-button" id="home-button">← Home</button>
+        <p class="eyebrow" id="app-eyebrow"></p>
+        <h2 id="app-title"></h2>
+        <p class="subtitle" id="app-description"></p>
+        <div id="app-content" class="coming-soon">This CobraOS workspace is ready for its next module.</div>
+      </section>
+      <nav class="dock" id="dock" aria-label="Pinned apps"></nav>
+    </main>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
